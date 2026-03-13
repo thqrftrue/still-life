@@ -1,4 +1,4 @@
-const API_KEY = "AIzaSyABFeaY9-IXapIDGWhg5YbWYOtVh1FPbc8"; // Cuidado ao publicar isso online!
+const API_KEY = "AIzaSyDiv-YGdEXv5_zHcfOFUQqcaOelB0TX9Sg"; // Cuidado ao publicar isso online!
 let currentLang = 'pt';
 let chatHistory = [];
 
@@ -140,4 +140,5 @@ async function sendMessage() {
 // Atalho: Enviar com a tecla Enter
 document.getElementById('user-input').addEventListener('keypress', (e) => {
     if (e.key === 'Enter') sendMessage();
+
 });
