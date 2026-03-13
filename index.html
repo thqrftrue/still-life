@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>IA com Personalidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu-container" class="screen">
+        <h1>Luna: IA Interativa</h1>
+        <button id="btn-play" onclick="startGame()">Jogar</button>
+        <button id="btn-lang" onclick="showLanguages()">Seleção de Idiomas</button>
+        <button id="btn-cred" onclick="showCredits()">Créditos</button>
+    </div>
+
+    <div id="language-container" class="screen hidden">
+        <h2>Selecione o Idioma</h2>
+        <button onclick="setLanguage('pt')">Português</button>
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('es')">Español</button>
+        <button class="btn-back" onclick="backToMenu()">Voltar</button>
+    </div>
+
+    <div id="credits-container" class="screen hidden">
+        <h2>Créditos</h2>
+        <p>Desenvolvido com Gemini API</p>
+        <p>Arte e Programação por: Você</p>
+        <button class="btn-back" onclick="backToMenu()">Voltar</button>
+    </div>
+
+    <div id="game-container" class="screen hidden">
+        <button id="back-to-menu-btn" onclick="backToMenu()">Sair do Jogo</button>
+        
+        <div id="ai-character">
+            <img src="assets/sprites/neutro.png" id="sprite" alt="IA">
+        </div>
+
+        <div id="chat-box">
+            <div id="history"></div>
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Diga algo...">
+                <button id="btn-send" onclick="sendMessage()">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

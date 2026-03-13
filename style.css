@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    background: url('assets/fundo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    color: white; /* Cor padrão do texto para menus ficarem visíveis */
+}
+
+/* Classe utilitária para esconder elementos */
+.hidden {
+    display: none !important;
+}
+
+/* Estilo das Telas de Menu */
+.screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7); /* Fundo escuro transparente para ler o menu melhor */
+}
+
+h1, h2 {
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 5px black;
+}
+
+button {
+    padding: 12px 24px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.btn-back {
+    background-color: #888;
+    margin-top: 30px;
+}
+
+.btn-back:hover {
+    background-color: #666;
+}
+
+/* Tela do Jogo */
+#game-container {
+    background: transparent;
+    justify-content: flex-end;
+    position: relative; /* Para posicionar o botão de sair */
+}
+
+#back-to-menu-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #f44336;
+}
+
+#back-to-menu-btn:hover {
+    background-color: #d32f2f;
+}
+
+#ai-character img {
+    height: 400px;
+    transition: transform 0.3s;
+}
+
+#chat-box {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    width: 80%;
+    padding: 20px;
+    border-radius: 10px 10px 0 0;
+    max-height: 300px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+#history {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.input-area { 
+    display: flex; 
+    margin-top: auto; 
+}
+
+input { 
+    flex: 1; 
+    padding: 10px; 
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.input-area button { 
+    margin: 0 0 0 10px; 
+}
